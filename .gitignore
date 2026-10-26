@@ -40,3 +40,13 @@ npm-debug.log
 yarn-error.log
 testem.log
 /typings
+
+# Backend and frontend workspace outputs
+/backend/target/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/out-tsc/
+/frontend/.angular/
+/frontend/coverage/
+/frontend/.env
+/frontend/.env.local
